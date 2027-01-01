@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Membership-Driven Authorization Architecture for Microsoft Power Pages"
+type: software
+authors:
+  - family-names: Timothy
+    given-names: "Sam Daniel J"
+    orcid: "https://orcid.org/0009-0007-2851-9401"
+    affiliation: "Sysfleet Consulting LLC"
+version: "1.1"
+date-released: "2027-01-01"
+doi: 10.5281/zenodo.18603960
+license: CC-BY-4.0
+repository-code: "https://github.com/samt-source/governance-first-authorization-architecture-for-microsoft-power-pages"
+url: "https://doi.org/10.5281/zenodo.18603960"
+keywords:
+  - Power Pages
+  - Power Platform
+  - Dataverse
+  - authorization
+  - access control
+  - zero trust
+  - government
