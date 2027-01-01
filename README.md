@@ -217,7 +217,7 @@ This work contributes a **reusable architectural pattern** for secure Power Page
 
 ## How to Cite
 
-Timothy, S. D. J. (2026). *Membership-Driven Authorization Architecture for Microsoft Power Pages* (Version 1.1). Sysfleet Consulting LLC. https://doi.org/10.5281/zenodo.25859400
+Timothy, S. D. J. (2027). *Membership-Driven Authorization Architecture for Microsoft Power Pages* (Version 1.1). Sysfleet Consulting LLC. https://doi.org/10.5281/zenodo.25859400
 
 GitHub also shows a "Cite this repository" option from the `CITATION.cff` file.
 
