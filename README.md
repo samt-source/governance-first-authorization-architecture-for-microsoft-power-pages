@@ -1,10 +1,10 @@
 # Membership-Driven Authorization Architecture for Microsoft Power Pages
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18603960.svg)](https://doi.org/10.5281/zenodo.18603960)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18603959.svg)](https://doi.org/10.5281/zenodo.18603959)
 
 **Author:** Sam Timothy ([ORCID 0009-0007-2851-9401](https://orcid.org/0009-0007-2851-9401)), Sysfleet Consulting LLC (d/b/a Sysfleet Tech Solutions)  
 **Version:** 1.1 (January 2027). First published February 11, 2026 as v1.0.1.  
-**DOI:** [10.5281/zenodo.18603960](https://doi.org/10.5281/zenodo.18603960)
+**DOI (all versions):** [10.5281/zenodo.18603959](https://doi.org/10.5281/zenodo.18603959) · **v1.1:** [10.5281/zenodo.25859400](https://doi.org/10.5281/zenodo.25859400) · **v1.0.1:** [10.5281/zenodo.18603960](https://doi.org/10.5281/zenodo.18603960)
 
 ## Overview
 
@@ -212,12 +212,12 @@ This work contributes a **reusable architectural pattern** for secure Power Page
 
 ## Change Log
 
-- **1.1 (January 2027):** Gatekeeper now renders protected content conditionally on the server instead of using a client-side redirect. Choice columns compared by integer value. Added a Contact-scoped table permission note and Section 3.3 Security Notes. Generic application name in the example.
+- **1.1 (January 1, 2027, [DOI 10.5281/zenodo.25859400](https://doi.org/10.5281/zenodo.25859400)):** Gatekeeper now renders protected content conditionally on the server instead of using a client-side redirect. Choice columns compared by integer value. Added a Contact-scoped table permission note and Section 3.3 Security Notes. Generic application name in the example.
 - **1.0.1 (February 11, 2026):** First published version ([DOI 10.5281/zenodo.18603960](https://doi.org/10.5281/zenodo.18603960)).
 
 ## How to Cite
 
-Timothy, S. D. J. (2026). *Membership-Driven Authorization Architecture for Microsoft Power Pages* (Version 1.1). Sysfleet Consulting LLC. https://doi.org/10.5281/zenodo.18603960
+Timothy, S. D. J. (2026). *Membership-Driven Authorization Architecture for Microsoft Power Pages* (Version 1.1). Sysfleet Consulting LLC. https://doi.org/10.5281/zenodo.25859400
 
 GitHub also shows a "Cite this repository" option from the `CITATION.cff` file.
 

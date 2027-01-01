@@ -9,10 +9,17 @@ authors:
     affiliation: "Sysfleet Consulting LLC"
 version: "1.1"
 date-released: "2027-01-01"
-doi: 10.5281/zenodo.18603960
+doi: 10.5281/zenodo.25859400
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.18603959
+    description: "Concept DOI, all versions"
+  - type: doi
+    value: 10.5281/zenodo.18603960
+    description: "Version 1.0.1"
 license: CC-BY-4.0
 repository-code: "https://github.com/samt-source/governance-first-authorization-architecture-for-microsoft-power-pages"
-url: "https://doi.org/10.5281/zenodo.18603960"
+url: "https://doi.org/10.5281/zenodo.18603959"
 keywords:
   - Power Pages
   - Power Platform
